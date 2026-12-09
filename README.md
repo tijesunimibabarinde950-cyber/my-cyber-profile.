@@ -17,7 +17,7 @@ I am a student interested in Information Technology and Cybersecurity.
 
 ## 🔗 Links
 - GitHub: https://github.com/tijesunimibabarinde950-cyber
-- LinkedIn: Add your LinkedIn profile link
+- LinkedIn: https://www.linkedin.com/in/teejay-babarinde-5a242143a/
 ## Lab 04 - Git Branching Practice
 
 I created a new branch called profile-test.
